@@ -47,6 +47,16 @@ coletando resíduos em diferentes ambientes escolares.
 - Desenvolvimento de interfaces.
 - Implementação de mecânicas de jogos.
 
+## Imagens do jogo
+
+| Tela inicial | Fase 1 - Pátio |
+|---|---|
+| ![Tela inicial](tela-inicial.png.jpeg) | ![Fase 1](fase-1.png.jpeg) |
+
+| Fase 2 - Quadra | Fase 3 - Biblioteca |
+|---|---|
+| ![Fase 2](fase-2.png.jpeg) | ![Fase 3](fase-3.png.jpeg) |
+
 ## Como executar
 
 1. Acesse o MIT App Inventor.
